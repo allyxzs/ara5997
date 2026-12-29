@@ -1,0 +1,33 @@
+{
+ "n": 5997,
+ "name": "Life in the Countryside Chronicler",
+ "function": "Diary of countryside life by season",
+ "palette": "#ff6e6e",
+ "layout": "rail",
+ "port": 59970,
+ "defaults": [
+  62.0,
+  15.5,
+  3.0,
+  10.0
+ ],
+ "result": [
+  46.5,
+  4.65,
+  45.5,
+  25.0
+ ],
+ "inputs": [
+  "Field events to record (countryside week tasks)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M20 62 L60 28 L100 62 M32 54 v42 h56 V54 M52 96 V72 h16 v24\" fill=\"none\" stroke=\"#ff6e6e\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+}
