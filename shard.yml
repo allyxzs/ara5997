@@ -1,0 +1,10 @@
+name: ara5997
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Life in the Countryside Chronicler — Diary of countryside life by season (ARA 5997, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5997:
+    main: src/main.cr
